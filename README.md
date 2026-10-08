@@ -45,9 +45,8 @@
 | **[Network Inspection Tool · GUI Edition](https://github.com/Yata-Datacom/Network-Device-Server-Inspection-Tool-GUI-Edition)** | SSH-based automated inspection for network devices & Linux servers — anomaly flagging, config backup, report export, connection profiles. | `Python` `SSH` `GUI` |
 | **[NADT — Network Automation Deployment Tool](https://github.com/Yata-Datacom/NADT-Network-Automation-Deployment-Tool)** | 🚧 Preview — vendor-agnostic zero-touch provisioning for switches (DHCP option 66/67 + TFTP), driven by a macro workbook. | `Python` `asyncio` `TFTP` `SQLite` |
 | **[Traffic Load Tester — Gateway Stress Tool](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool)** | High-concurrency gateway / server traffic testing over TCP + UDP, with live PPS and bandwidth monitoring. | `Python` `Sockets` `GUI` |
-| **[DSH Portable · DeepSeek Harness launcher](https://github.com/Yata-Datacom/DeepSeekHarness-Portable)** | Green portable launcher for DeepSeek Harness — unzip, double-click, run; OS preflight, never overwrites by default, clean uninstall, ships zero API keys. | `PowerShell` `WinForms` `Node.js` |
-
-> The three inspection / automation tools ship with `pytest` suites + GitHub Actions (multi-OS tests, lint, Windows build artifacts); the portable launcher ships its own environment-isolation verifier.
+| **[Hermes Security Skills](https://github.com/Yata-Datacom/hermes-security-skills)** | Hermes Agent skill pack for defensive security ops — IP-ban orchestration with threat-intent analysis, plus Linux threat hunting (ICMP/DNS tunnels, C2 beacons, DGA). Desensitised, bilingual docs. | `Python` `YAML` |
+> The three inspection / automation tools ship with `pytest` suites + GitHub Actions (multi-OS tests, lint, Windows build artifacts); the skill pack ships runnable scripts and a bilingual README.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
