@@ -54,7 +54,7 @@
 
 <div align="center">
 <img src="./assets/badges/huawei-hcie.png" height="110" alt="Huawei Certified ICT Expert – Datacom (HCIE-Datacom)" title="Huawei Certified ICT Expert – Datacom (HCIE-Datacom) · Huawei" />
-<img src="./assets/badges/huawei-hcip-medal.png" height="110" alt="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing) medal" title="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing) · physical medal" />
+<img src="./assets/badges/huawei-hcip-medal.png" height="110" alt="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing)" title="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing) · Huawei" />
 <img src="./assets/badges/huawei-hcip.png" height="110" alt="Huawei Certified ICT Professional – IoT (HCIP-IoT)" title="Huawei Certified ICT Professional – IoT (HCIP-IoT) · Huawei" />
 <!-- credly-badges:start -->
 <img src="./assets/badges/credly-1.png" height="110" alt="Advanced System Administrator in Ansible" title="Red Hat Certified Advanced System Administrator in Ansible · Red Hat" />
