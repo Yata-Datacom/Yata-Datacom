@@ -53,9 +53,9 @@
 ## 🏅 Certifications
 
 <div align="center">
-<img src="./assets/badges/huawei-hcie.png" height="110" alt="Huawei Certified ICT Expert (HCIE)" title="Huawei Certified ICT Expert (HCIE)" />
-<img src="./assets/badges/huawei-hcip-medal.png" height="110" alt="Huawei Certified ICT Professional (HCIP) medal" title="Huawei Certified ICT Professional (HCIP) · physical medal" />
-<img src="./assets/badges/huawei-hcip.png" height="110" alt="Huawei Certified ICT Professional (HCIP)" title="Huawei Certified ICT Professional (HCIP)" />
+<img src="./assets/badges/huawei-hcie.png" height="110" alt="Huawei Certified ICT Expert – Datacom (HCIE-Datacom)" title="Huawei Certified ICT Expert – Datacom (HCIE-Datacom) · Huawei" />
+<img src="./assets/badges/huawei-hcip-medal.png" height="110" alt="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing) medal" title="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing) · physical medal" />
+<img src="./assets/badges/huawei-hcip.png" height="110" alt="Huawei Certified ICT Professional – IoT (HCIP-IoT)" title="Huawei Certified ICT Professional – IoT (HCIP-IoT) · Huawei" />
 <!-- credly-badges:start -->
 <img src="./assets/badges/credly-1.png" height="110" alt="Advanced System Administrator in Ansible" title="Red Hat Certified Advanced System Administrator in Ansible · Red Hat" />
 <img src="./assets/badges/credly-2.png" height="110" alt="Engineer in Ansible" title="Red Hat Certified Engineer in Ansible · Red Hat" />
