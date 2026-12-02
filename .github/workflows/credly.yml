@@ -37,6 +37,8 @@ jobs:
         env:
           CREDLY_USER: ${{ secrets.CREDLY_USER }}
           CARD_TITLE: Yata-Datacom
+          # 主页只放 RHCE（其余红帽徽章保留在 Credly，不进 README）
+          CREDLY_KEEP: "Engineer in Ansible"
         run: python tools/gen_credly_card.py
 
       - name: 提交变更

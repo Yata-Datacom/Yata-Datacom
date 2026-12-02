@@ -57,10 +57,10 @@
 <img src="./assets/badges/huawei-hcip-medal.png" height="110" alt="华为认证 ICT 高级工程师 – 云计算 (HCIP-Cloud Computing)" title="Huawei Certified ICT Professional – Cloud Computing (HCIP-Cloud Computing) · 华为" />
 <img src="./assets/badges/huawei-hcip.png" height="110" alt="华为认证 ICT 高级工程师 – 物联网 (HCIP-IoT)" title="Huawei Certified ICT Professional – IoT (HCIP-IoT) · 华为" />
 <!-- credly-badges:start -->
-<img src="./assets/badges/credly-1.png" height="110" alt="Advanced System Administrator in Ansible" title="Red Hat Certified Advanced System Administrator in Ansible · Red Hat" />
-<img src="./assets/badges/credly-2.png" height="110" alt="Engineer in Ansible" title="Red Hat Certified Engineer in Ansible · Red Hat" />
-<img src="./assets/badges/credly-3.png" height="110" alt="System Administrator (RHCSA)" title="Red Hat Certified System Administrator (RHCSA) · Red Hat" />
+<img src="./assets/badges/credly-1.png" height="110" alt="红帽认证工程师 – Ansible 自动化 (RHCE)" title="Red Hat Certified Engineer in Ansible · Red Hat" />
 <!-- credly-badges:end -->
+<img src="./assets/badges/confluent-dse.png" height="110" alt="Confluent 数据流工程师基础认证 (Data Streaming Engineer Foundations)" title="Data Streaming Engineer Foundations · Confluent" />
+<img src="./assets/badges/oracle-oci-associate.png" height="110" alt="Oracle 云基础设施 2025 认证架构师助理 (OCI Architect Associate)" title="Oracle Cloud Infrastructure 2025 Certified Architect Associate · Oracle" />
 <img src="./assets/badges/cwl-k8s-rta.png" height="110" alt="CWL 认证 Kubernetes 红队分析师 (K8s-RTA)" title="Certified Kubernetes Red Team Analyst (K8s-RTA) · CyberWarFare Labs" />
 </div>
 

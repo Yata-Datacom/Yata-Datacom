@@ -40,6 +40,9 @@ NORD = {
 FONT = "Segoe UI,Helvetica,Arial,sans-serif"
 USER = os.environ.get("CREDLY_USER", "").strip()
 TITLE = os.environ.get("CARD_TITLE", "Yata-Datacom")
+# 只保留名字/颁发方命中的徽章（逗号分隔、不区分大小写）；留空 = 全部保留。
+# 用途：主页只展示 RHCE，其余红帽徽章在 Credly 上仍有效但不进 README。
+KEEP = [k.strip().lower() for k in os.environ.get("CREDLY_KEEP", "").split(",") if k.strip()]
 OUT = Path(__file__).resolve().parent.parent / "assets" / "credly-badges.svg"
 BADGE_DIR = Path(__file__).resolve().parent.parent / "assets" / "badges"
 README = Path(__file__).resolve().parent.parent / "README.md"
@@ -115,6 +118,9 @@ def collect(user: str) -> dict:
         tpl = b.get("badge_template") or {}
         ents = ((tpl.get("issuer") or {}).get("entities") or [{}])
         issuer = (ents[0].get("entity") or {}).get("name") or "—"
+        name = tpl.get("name") or "—"
+        if KEEP and not any(k in name.lower() or k in issuer.lower() for k in KEEP):
+            continue
         issuers[issuer] += 1
         for s in (tpl.get("skills") or []):
             if s.get("name"):
@@ -142,7 +148,7 @@ def collect(user: str) -> dict:
                               BADGE_DIR / f"credly-{len(items) + 1}.png"),
             "issued": (b.get("issued_at") or "")[:10],
         })
-    return {"total": len(badges), "issuers": issuers, "skills": skills, "active": active,
+    return {"total": len(items), "issuers": issuers, "skills": skills, "active": active,
             "expiring": expiring, "items": items}
 
 
