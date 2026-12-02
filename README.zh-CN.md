@@ -54,12 +54,14 @@
 
 <div align="center">
 <img src="./assets/badges/huawei-hcie.png" height="110" alt="Huawei Certified ICT Expert (HCIE)" title="Huawei Certified ICT Expert (HCIE) · 华为认证 ICT 专家" />
+<img src="./assets/badges/huawei-hcip-medal.png" height="110" alt="Huawei Certified ICT Professional (HCIP) 认证徽章" title="Huawei Certified ICT Professional (HCIP) · 华为认证 ICT 高级工程师（实物徽章）" />
 <img src="./assets/badges/huawei-hcip.png" height="110" alt="Huawei Certified ICT Professional (HCIP)" title="Huawei Certified ICT Professional (HCIP) · 华为认证 ICT 高级工程师" />
 <!-- credly-badges:start -->
 <img src="./assets/badges/credly-1.png" height="110" alt="Advanced System Administrator in Ansible" title="Red Hat Certified Advanced System Administrator in Ansible · Red Hat" />
 <img src="./assets/badges/credly-2.png" height="110" alt="Engineer in Ansible" title="Red Hat Certified Engineer in Ansible · Red Hat" />
 <img src="./assets/badges/credly-3.png" height="110" alt="System Administrator (RHCSA)" title="Red Hat Certified System Administrator (RHCSA) · Red Hat" />
 <!-- credly-badges:end -->
+<img src="./assets/badges/green-emblem.png" height="110" alt="认证徽章" title="认证徽章" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
