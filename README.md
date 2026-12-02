@@ -61,7 +61,7 @@
 <img src="./assets/badges/credly-2.png" height="110" alt="Engineer in Ansible" title="Red Hat Certified Engineer in Ansible · Red Hat" />
 <img src="./assets/badges/credly-3.png" height="110" alt="System Administrator (RHCSA)" title="Red Hat Certified System Administrator (RHCSA) · Red Hat" />
 <!-- credly-badges:end -->
-<img src="./assets/badges/green-emblem.png" height="110" alt="Certification badge" title="Certification badge" />
+<img src="./assets/badges/cwl-k8s-rta.png" height="110" alt="CWL Certified Kubernetes Red Team Analyst (K8s-RTA)" title="Certified Kubernetes Red Team Analyst (K8s-RTA) · CyberWarFare Labs" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
