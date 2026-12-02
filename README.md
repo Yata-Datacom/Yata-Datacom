@@ -59,8 +59,8 @@
 <!-- credly-badges:start -->
 <img src="./assets/badges/credly-1.png" height="110" alt="Engineer in Ansible" title="Red Hat Certified Engineer in Ansible · Red Hat" />
 <!-- credly-badges:end -->
-<img src="./assets/badges/confluent-dse.png" height="110" alt="Data Streaming Engineer Foundations (Confluent)" title="Data Streaming Engineer Foundations · Confluent" />
 <img src="./assets/badges/oracle-oci-associate.png" height="110" alt="Oracle Cloud Infrastructure 2025 Certified Architect Associate" title="Oracle Cloud Infrastructure 2025 Certified Architect Associate · Oracle" />
+<img src="./assets/badges/confluent-dse.png" height="110" alt="Data Streaming Engineer Foundations (Confluent)" title="Data Streaming Engineer Foundations · Confluent" />
 <img src="./assets/badges/cwl-k8s-rta.png" height="110" alt="CWL Certified Kubernetes Red Team Analyst (K8s-RTA)" title="Certified Kubernetes Red Team Analyst (K8s-RTA) · CyberWarFare Labs" />
 </div>
 

@@ -86,6 +86,76 @@ def wrap2(s: str, width: int = 22) -> list[str]:
     return [lines[0], truncate(" ".join(lines[1:]), width)]
 
 
+def _strip_white_bg(path: Path) -> None:
+    """
+    把徽章 PNG 的纯白画布改成透明，否则深色主题的 README 上会显示成白方块。
+
+    为什么不用简单阈值：Credly 导出的徽章是「扁平化白底」，四角纯白但主体周围有浅灰描边。
+    这里只清「与画布四边连通的近白像素」，再把边界环上偏白的像素换算成软 alpha，
+    主体内部的白色设计（文字、白框、内圆）因为有彩色轮廓包着，泛洪进不去，不会被误删。
+    没装 Pillow 就跳过（CI 里显式 pip install pillow；本地没装也不影响脚本其它部分）。
+    """
+    try:
+        from PIL import Image
+        from collections import deque
+    except Exception:
+        return
+    try:
+        im = Image.open(path).convert("RGBA")
+        w, h = im.size
+        px = im.load()
+        lum = lambda p: (p[0] * 299 + p[1] * 587 + p[2] * 114) // 1000
+        WHITE_MIN, SOFT_FROM = 224, 200
+
+        seen = [[False] * w for _ in range(h)]
+        q = deque()
+        for x in range(w):
+            q.append((x, 0)); q.append((x, h - 1))
+        for y in range(h):
+            q.append((0, y)); q.append((w - 1, y))
+        while q:
+            x, y = q.popleft()
+            if not (0 <= x < w and 0 <= y < h) or seen[y][x]:
+                continue
+            seen[y][x] = True
+            p = px[x, y]
+            if p[3] == 0:
+                q.extend(((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
+                continue
+            if min(p[:3]) > WHITE_MIN:
+                px[x, y] = (p[0], p[1], p[2], 0)
+                q.extend(((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
+
+        # 边界环：贴透明区且偏白 → 软 alpha + 取邻近深色作前景色，避免深色底上出现灰白描边
+        fg = {}
+        for y in range(h):
+            for x in range(w):
+                r, g, b, a = px[x, y]
+                if a >= 250 and lum((r, g, b)) < SOFT_FROM:
+                    fg[(x, y)] = (r, g, b)
+        for y in range(h):
+            for x in range(w):
+                r, g, b, a = px[x, y]
+                if a == 0 or lum((r, g, b)) < SOFT_FROM:
+                    continue
+                if not any(0 <= x + dx < w and 0 <= y + dy < h and px[x + dx, y + dy][3] == 0
+                           for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                    continue
+                na = max(0, min(255, round(255 * (255 - lum((r, g, b))) / (255 - SOFT_FROM))))
+                if na >= a:
+                    continue
+                best, bestd = (r, g, b), 99
+                for dy in range(-3, 4):
+                    for dx in range(-3, 4):
+                        c = fg.get((x + dx, y + dy))
+                        if c is not None and abs(dx) + abs(dy) < bestd:
+                            bestd, best = abs(dx) + abs(dy), c
+                px[x, y] = (best[0], best[1], best[2], na)
+        im.save(path, "PNG", optimize=True)
+    except Exception as e:
+        print(f"  ⚠ 去白底失败，保留原始图片: {e}")
+
+
 def save_image(url: str, out: Path) -> str:
     """
     把徽章图片另存为仓库内的 PNG，**不**内嵌进 SVG。
@@ -102,6 +172,7 @@ def save_image(url: str, out: Path) -> str:
             return ""
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(raw)
+        _strip_white_bg(out)          # 白底 → 透明，深色主题下不出现白方块
         return out.name
     except Exception as e:
         print(f"  ⚠ 图片下载失败 {str(url)[:60]}: {e}")

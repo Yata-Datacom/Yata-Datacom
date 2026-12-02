@@ -59,8 +59,8 @@
 <!-- credly-badges:start -->
 <img src="./assets/badges/credly-1.png" height="110" alt="红帽认证工程师 – Ansible 自动化 (RHCE)" title="Red Hat Certified Engineer in Ansible · Red Hat" />
 <!-- credly-badges:end -->
-<img src="./assets/badges/confluent-dse.png" height="110" alt="Confluent 数据流工程师基础认证 (Data Streaming Engineer Foundations)" title="Data Streaming Engineer Foundations · Confluent" />
 <img src="./assets/badges/oracle-oci-associate.png" height="110" alt="Oracle 云基础设施 2025 认证架构师助理 (OCI Architect Associate)" title="Oracle Cloud Infrastructure 2025 Certified Architect Associate · Oracle" />
+<img src="./assets/badges/confluent-dse.png" height="110" alt="Confluent 数据流工程师基础认证 (Data Streaming Engineer Foundations)" title="Data Streaming Engineer Foundations · Confluent" />
 <img src="./assets/badges/cwl-k8s-rta.png" height="110" alt="CWL 认证 Kubernetes 红队分析师 (K8s-RTA)" title="Certified Kubernetes Red Team Analyst (K8s-RTA) · CyberWarFare Labs" />
 </div>
 
