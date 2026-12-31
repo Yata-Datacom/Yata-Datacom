@@ -42,7 +42,7 @@
 
 | 项目 | 一句话说明 | 技术栈 |
 | :-- | :-- | :-- |
-| **[网络设备巡检工具 · GUI 版](https://github.com/Yata-Datacom/Network-Device-Server-Inspection-Tool-GUI-Edition)** | 网络设备 / Linux 服务器自动巡检：异常检测、配置备份、报告导出、连接配置管理。 | `Python` `SSH` `GUI` |
+| **[Periksa](https://github.com/Yata-Datacom/Periksa)** | 网络设备 / Linux 服务器自动巡检：异常检测、配置备份、报告导出、连接配置管理。 | `Python` `SSH` `GUI` |
 | **[NADT — 网络自动化交付工具](https://github.com/Yata-Datacom/NADT-Network-Automation-Deployment-Tool)** | 🚧 预览版 —— 厂商无关的交换机批量**零接触开局**（DHCP option 66/67 + TFTP），宏工作簿驱动。 | `Python` `asyncio` `TFTP` `SQLite` |
 | **[流量负载测试器 — 网关压测工具](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool)** | 网关 / 服务器高并发流量压测，TCP + UDP，实时 PPS 与带宽监控。 | `Python` `Sockets` `GUI` |
 | **[Hermes 安全技能包](https://github.com/Yata-Datacom/hermes-security-skills)** | Hermes Agent 防御性安全技能包：封禁编排 + 威胁意图分析，以及 Linux 威胁狩猎（ICMP/DNS 隧道、C2 心跳、DGA）。已脱敏，中英双语文档。 | `Python` `YAML` |
