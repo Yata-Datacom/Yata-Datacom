@@ -42,9 +42,9 @@
 
 | 项目 | 一句话说明 | 技术栈 |
 | :-- | :-- | :-- |
+| **[Jalur](https://github.com/Yata-Datacom/Jalur)** | 网络工程师单文件免安装工作台 + 轻量 SDN 控制器控制台：拓扑（LLDP）、意图→策略（dry-run/rollback）、批量巡检、配置模板、REST v2、Web 控制台。 | `Python` `SDN` `REST` |
 | **[Periksa](https://github.com/Yata-Datacom/Periksa)** | 网络设备 / Linux 服务器自动巡检：异常检测、配置备份、报告导出、连接配置管理。 | `Python` `SSH` `GUI` |
 | **[NADT — 网络自动化交付工具](https://github.com/Yata-Datacom/NADT-Network-Automation-Deployment-Tool)** | 🚧 预览版 —— 厂商无关的交换机批量**零接触开局**（DHCP option 66/67 + TFTP），宏工作簿驱动。 | `Python` `asyncio` `TFTP` `SQLite` |
-| **[流量负载测试器 — 网关压测工具](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool)** | 网关 / 服务器高并发流量压测，TCP + UDP，实时 PPS 与带宽监控。 | `Python` `Sockets` `GUI` |
 | **[Hermes 安全技能包](https://github.com/Yata-Datacom/hermes-security-skills)** | Hermes Agent 防御性安全技能包：封禁编排 + 威胁意图分析，以及 Linux 威胁狩猎（ICMP/DNS 隧道、C2 心跳、DGA）。已脱敏，中英双语文档。 | `Python` `YAML` |
 > 三个巡检 / 自动化工具都配了 `pytest` 测试套件 + GitHub Actions（多平台测试、代码风格检查、Windows 打包产物）；技能包附带可直接运行的脚本与双语 README。
 
