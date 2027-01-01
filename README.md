@@ -42,9 +42,9 @@
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
+| **[Jalur](https://github.com/Yata-Datacom/Jalur)** | Single-file, zero-install workbench for network engineers + lightweight SDN controller console — topology (LLDP), intent→policy with dry-run/rollback, batch inspection, config templates, REST v2, web console. | `Python` `SDN` `REST` |
 | **[Periksa](https://github.com/Yata-Datacom/Periksa)** | SSH-based automated inspection for network devices & Linux servers — anomaly flagging, config backup, report export, connection profiles. | `Python` `SSH` `GUI` |
 | **[NADT — Network Automation Deployment Tool](https://github.com/Yata-Datacom/NADT-Network-Automation-Deployment-Tool)** | 🚧 Preview — vendor-agnostic zero-touch provisioning for switches (DHCP option 66/67 + TFTP), driven by a macro workbook. | `Python` `asyncio` `TFTP` `SQLite` |
-| **[Traffic Load Tester — Gateway Stress Tool](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool)** | High-concurrency gateway / server traffic testing over TCP + UDP, with live PPS and bandwidth monitoring. | `Python` `Sockets` `GUI` |
 | **[Hermes Security Skills](https://github.com/Yata-Datacom/hermes-security-skills)** | Hermes Agent skill pack for defensive security ops — IP-ban orchestration with threat-intent analysis, plus Linux threat hunting (ICMP/DNS tunnels, C2 beacons, DGA). Desensitised, bilingual docs. | `Python` `YAML` |
 > The three inspection / automation tools ship with `pytest` suites + GitHub Actions (multi-OS tests, lint, Windows build artifacts); the skill pack ships runnable scripts and a bilingual README.
 
